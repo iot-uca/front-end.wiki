@@ -17,6 +17,8 @@ So far, the exposed resources are:
 
 ## _**How to run the middleware-api**_
 
+> I have temporarily added the compiled jar to the target folder, so anyone could run the app by steping at that folder and running `java -jar jar_name` on command prompt
+
 The middleware-api is a Java SpringBoot Maven Project. In order to get the .jar to run it, you need to compile the Project thru Maven:
 * Step inside _cosmos-middle-api_ folder
 * Open command-line and run `mvn clean install -e` 
