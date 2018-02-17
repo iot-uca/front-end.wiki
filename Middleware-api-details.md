@@ -26,6 +26,6 @@ Alternatively you could run it as a Java Application from Eclipse IDE.
 
 If you check at `src/main/resources` you will find the `application.properties` file containing the port on which the rest-api will be listening (i.e 8090). Of course, this is configurable.
 
-SpringBoot version: 1.5.9.RELEASE
-Maven version: greater than 3.3.0 
-Java version: 1.8.0_101
+* SpringBoot version: 1.5.9.RELEASE
+* Maven version: greater than 3.3.0 
+* Java version: 1.8.0_101
