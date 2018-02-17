@@ -2,6 +2,7 @@
 
 1. Create a service for getting the most executed actions/commands (should be a HttpMethod GET, since no data is sent on the request)
 2. Create a service for getting last actions/commands executed (should be a HttpMethod GET, since no data is sent on the request)
+3. Center the canvas whenever user has selected less than 3 data stream to visualize
 
 ### For Security View
 
