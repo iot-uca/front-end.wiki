@@ -17,9 +17,15 @@ So far, the exposed resources are:
 
 ## _**How to run the middleware-api**_
 
-The middleware-api is a Java SpringBoot Maven Project. In order to get the .jar to run it, you need to compile the Project thru Maven running 'mvn clean install -e'. After that you could run 'java -jar jar_name'.
+The middleware-api is a Java SpringBoot Maven Project. In order to get the .jar to run it, you need to compile the Project thru Maven:
+* Step inside _cosmos-middle-api_ folder
+* Open command-line and run `mvn clean install -e` 
+* Step inside _target_ folder and run `java -jar jar_name`
 
 Alternatively you could run it as a Java Application from Eclipse IDE.
 
 If you check at `src/main/resources` you will find the `application.properties` file containing the port on which the rest-api will be listening (i.e 8090). Of course, this is configurable.
 
+SpringBoot version: 1.5.9.RELEASE
+Maven version: greater than 3.3.0 
+Java version: 1.8.0_101
