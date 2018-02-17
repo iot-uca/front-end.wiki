@@ -1,7 +1,3 @@
-# _**Middleware-api details**_
-
-***
-
 ## _**Middleware-api services details**_
 
 So far, the exposed resources are:
