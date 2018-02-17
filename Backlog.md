@@ -2,6 +2,7 @@
 ### From middleware-api perspective
 1. Create a service for getting the most executed actions/commands (should be a HttpMethod GET, since no data is sent on the request)
 2. Create a service for getting last actions/commands executed (should be a HttpMethod GET, since no data is sent on the request)
+3. Implement Junit for the Controller
 ### From ui perspective
 3. Center the canvas whenever user has selected less than 3 data stream to visualize
 4. Define a better way to get a random color from main color family (for charts)
