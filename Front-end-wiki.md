@@ -1,0 +1,29 @@
+# _**Middleware-api details**_
+
+***
+
+## _**Middleware-api services details**_
+
+So far, the exposed resources are:
+
+1. **GET** `/testAvailable`  : useful for checking that the rest api is up.
+sample request: `localhost:8090/testAvailable `
+simple JSON response: `"Service is available"`
+
+2. **GET** `/dataStream/availables`  : answering all the available data streams.
+sample request: `localhost:8090`/dataStream/availables`
+simple JSON response: `["Temperature", "Pressure", "Humidity"]`
+
+3. **GET** `/dataStream/{name}`  : where {name} stands for the name of the data stream you want to retrieve information about.
+sample request: `localhost:8090//dataStream/Temperature `
+sample response: `{"name" : "Temperature", "currentValue" : 16, "lastUpdate" : "October 7, 2017 18:25:28 {(GMT-03:00) Local Time}", "dataPoints" : [ {"timestamp" : "October 7, 2017 18:25:28 {(GMT-03:00) Local Time}", "value" : 16 } ] }`
+
+
+## _**How to run the middleware-api **_
+
+The middleware-api is a Java SpringBoot Maven Project. In order to get the .jar to run it, you need to compile the Project thru Maven running 'mvn clean install -e'. After that you could run 'java -jar jar_name'.
+
+Alternatively you could run it as a Java Application from Eclipse IDE.
+
+If you check at `src/main/resources` you will find the `application.properties` file containing the port on which the rest-api will be listening (i.e 8090).
+
