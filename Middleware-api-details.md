@@ -1,5 +1,7 @@
 ## _**Middleware-api services details**_
 
+> Note that for now, it assumes the backend rest api running in the same machine and port 8010.
+
 So far, the exposed resources are:
 
 1. **GET** `/testAvailable`  : useful for checking that the rest api is up.
