@@ -28,3 +28,4 @@
 16. _Create different files to reflect responsabilities isolation (i.e JavaScript, HTML, CSS, etc.)  ==> DONE!_
 17. Analyze CORs problem, best approach to solve it and contrast it with solution already implemented
 18. VUE
+19. Analyze possibility to include some persistence on front-end side (to improve ux and reflect preferences)
