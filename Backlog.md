@@ -25,6 +25,6 @@
 13. Define what-if scenarios and best approach to tackle them
 14. Analyze integration with Zookeeper & Docker
 15. Analyze how the IPs will be resolved for the services and UI
-16. Create different files to reflect responsabilities isolation (i.e JavaScript, HTML, CSS, etc.)
+16. Create different files to reflect responsabilities isolation (i.e JavaScript, HTML, CSS, etc.)  ==> DONE!
 17. Analyze CORs problem, best approach to solve it and contrast it with solution already implemented
 18. VUE
